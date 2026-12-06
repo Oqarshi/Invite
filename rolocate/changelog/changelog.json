@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "version": "47.5",
+      "date": "",
+      "type": "patch",
+      "description": "Minor Changes",
+      "changes": {
+      "added": [
+        ],
+        "improved": [
+          "Simplier loading bar for searching for server regions."
+        ],
+        "fixed": [
+          "Notification popup would not recognize if a Roblox game is a singleplayer game. Instead, it would detect that nobody was playing the game. Now it is fixed.",
+          "Roblox serverhop button is now same size as the Roblox play button.",
+          "Smaller Roblox bar not changing the size of the Roblox profile image."
+        ]
+      }
+    },
+    {
       "version": "47.4",
       "date": "2026-10-19",
       "type": "patch",
