@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "47.6",
+      "date": "2026-12-17",
+      "type": "patch",
+      "description": "Minor Changes",
+      "changes": {
+      "added": [
+        ],
+        "improved": [
+          "Simple Css changes to the settings page.",
+          "Added Qatar in server regions list, and added more datacenters."
+        ]
+      }
+    },
+    {
       "version": "47.5",
       "date": "2026-12-6",
       "type": "patch",
